@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>MaxRevitBridge</Name>
+    <Assembly>MaxRevitBridge\MaxRevitBridge.dll</Assembly>
+    <AddInId>7E1D4C7A-5B0A-4F0B-9C55-3D1B6A2F8E11</AddInId>
+    <FullClassName>MaxRevitBridge.App</FullClassName>
+    <VendorId>MRBR</VendorId>
+    <VendorDescription>Max to Revit Bridge</VendorDescription>
+  </AddIn>
+</RevitAddIns>
